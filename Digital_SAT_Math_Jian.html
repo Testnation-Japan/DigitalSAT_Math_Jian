@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Digital SAT Math Challenge</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font */
+        body { font-family: "Inter", sans-serif; background-color: #f7f9fb; }
+        /* Style for question numbers */
+        .question-number { font-weight: 700; color: #1e40af; }
+    </style>
+    <!-- Load MathJax for LaTeX rendering -->
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-xl p-6 sm:p-10">
+
+        <!-- Title -->
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-2 border-b-4 border-indigo-500 pb-2">
+            Advanced Digital SAT Math Challenge (20 Questions)
+        </h1>
+
+        <!-- Instructions -->
+        <p class="text-lg text-gray-600 mb-8 italic">
+            Instructions: Solve each problem and select the best answer. All mathematical expressions (including exponents and fractions) are rendered using MathJax.
+        </p>
+
+        <div id="quiz-container" class="space-y-8">
+            
+            <!-- Question 1 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 1:</span></h4>
+                <p class="mb-4">A road is damaged with several semi-cylindrical potholes. There are 10 large holes and 13 small holes. The large holes have a radius of $1 \text{ meter}$ and a length of $10 \text{ meters}$. The small holes have a radius of $0.5 \text{ meters}$ and a length of $10 \text{ meters}$. Help the municipal corporation calculate the total amount of cement needed to fill those potholes. (Use $\pi \approx 3.14$)</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $31.82 \text{ m}^3$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $319.39 \text{ m}^3$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $157.53 \text{ m}^3$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $20.82 \text{ m}^3$</div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 2:</span></h4>
+                <p class="mb-4">A right circular cylinder is drilled straight through a cube, perpendicular to two opposite faces, as shown in the diagram. The side length of the cube is $8 \text{ units}$, and the cylinder's radius is $4 \text{ units}$. What percentage of the original cube's volume has been removed by the cylinder?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $12.5\pi\%$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $50\pi\%$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $25\pi\%$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $100\pi\%$</div>
+                </div>
+            </div>
+            
+            <!-- Question 3 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 3:</span></h4>
+                <p class="mb-4">The graph of the quadratic function $f(x) = ax^2 + bx + c$ is shown below. Based on the figure, which of the following correctly describes the signs of the coefficients $a$, $b$, and $c$?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $a > 0,\ b > 0,\ c > 0$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $a < 0,\ b < 0,\ c > 0$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $a > 0,\ b < 0,\ c > 0$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $a > 0,\ b > 0,\ c < 0$</div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 4:</span></h4>
+                <p class="mb-4">An advertising banner with a rectangular shape has a length that is $4\text{ cm}$ less than three times its width, $w$. A supporting cable is added to this banner, running along the diagonal, and the cable must be exactly $2\text{ cm}$ longer than the banner's length. What is the width of the banner, in centimeters?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $6 + 2\sqrt{6}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $6 - 2\sqrt{6}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $18 + 2\sqrt{78}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $18 - 2\sqrt{78}$</div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 5:</span></h4>
+                <p class="mb-4">A man tests a stunt drone, launching it straight upward from ground level. The graph shows the drone's height $k$ (in meters) as a function of time $l$ (in seconds). The path is parabolic with a maximum height of $20\text{ meters}$ at $t=3\text{ seconds}$, and it passes through $(2, 18)$. What is the highest time that the drone is exactly $12\text{ meters}$ above the ground?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $1\text{ s}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $13\text{ s}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $7\text{ s}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $5\text{ s}$</div>
+                </div>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 6:</span></h4>
+                <p class="mb-4">The figure shows a shape composed of a square and an equilateral triangle, where each side of the shape measures $1\text{ unit}$. What is the total area of the figure?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $5$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $7$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $\frac{\sqrt{3}}{4}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $1+\frac{\sqrt{3}}{4}$</div>
+                </div>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 7:</span></h4>
+                <p class="mb-4">A drone takes off and flies in a straight line at a $45^\circ$ angle to the ground. After flying $100\text{ meters}$, how high is the drone above the ground, in meters?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $50 \text{ meters}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $50\sqrt{2} \text{ meters}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $100 \text{ meters}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $100\sqrt{2}$</div>
+                </div>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 8:</span></h4>
+                <p class="mb-4">In the figure, the large triangle is an equilateral triangle with a side length of $10$. Within the triangle, three equal circles are placed such that each circle is tangent to two sides of the triangle and two other circles. Find the area of the shaded region.</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $25(\sqrt{3} - \frac{\pi}{6})$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $25(\sqrt{3} -\frac{\pi}{2})$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $25(\sqrt{3} - \pi)$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $25(\frac{\sqrt{3}}{4} - \frac{\pi}{2})$</div>
+                </div>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 9:</span></h4>
+                <p class="mb-4">SpaceX is building a rocket and plans to send $400$ food capsules to the International Space Station. The figure shows the shape and dimensions of one food capsule (in meters): a cylinder of height $0.25$ and radius $0.25$. Calculate the total internal space required inside the rocket to carry all $400$ food capsules.</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $25\text{ m}^3$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $100\text{ m}^3$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $25\text{ m}^2$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $\frac{25}{3}\text{ m}^3$</div>
+                </div>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 10:</span></h4>
+                <p class="mb-4">The figure shows a rectangular prism containing two identical spheres, each with a radius of $r$. The spheres are tangent to each other and to the top, bottom, front, back, left, and right faces of the prism. In terms of $r$, what is the volume of the region inside the prism but outside the two spheres?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $8r^3 - \frac{4}{3}\pi r^3$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $16r^3 - \frac{8}{3}\pi r^3$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $8r^3 - \frac{8}{3}\pi r^3$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $16r^3 - \frac{4}{3}\pi r^3$</div>
+                </div>
+            </div>
+
+            <!-- Question 11 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 11:</span></h4>
+                <p class="mb-4">A ball is thrown such that its height is shown in the graph. After each bounce, the maximum height reduces to $80\%$ of the previous height. The horizontal distance between each bounce is constant. Based on the trajectory, what is the approximate maximum height of the ball after the $3\text{rd}$ bounce? Round the final answer to the nearest integer.</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $4 \text{ m}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $5 \text{ m}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $6 \text{ m}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $8 \text{ m}$</div>
+                </div>
+            </div>
+
+            <!-- Question 12 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 12:</span></h4>
+                <p class="mb-4">The image shows a regular pentagon with side length $x$ and apothem length $x+2$. If the area of the pentagon is $120 \text{ cm}^2$, what is the perimeter of the pentagon, in centimeters?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $20$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $6$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $8$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $30$</div>
+                </div>
+            </div>
+
+            <!-- Question 13 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 13:</span></h4>
+                <p class="mb-4">A cube-shaped container with side length of $10\text{ cm}$ is completely filled with water. A solid metal sphere with a radius of $3\text{ cm}$ is then submerged into the container. How much water, in cubic centimeters, will overflow?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $36\pi$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $1000-36\pi$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $9\pi$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $100-9\pi$</div>
+                </div>
+            </div>
+
+            <!-- Question 14 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 14:</span></h4>
+                <p class="mb-4">The figure shows the graphs of a parabola, $x = \frac{4}{9}y^2 - 4$, and a line, $y = -2x$, that intersect exactly at one point with a non-negative $x$-coordinate. What is the sum of the coordinates of that point? Round your answer to four decimal places.</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $5.4219$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $-3.7347$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $-1.8073$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $1.2448$</div>
+                </div>
+            </div>
+
+            <!-- Question 15 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 15:</span></h4>
+                <p class="mb-4">The curve shown in the plot is a polynomial function. Identify the equation for the curve from the given plot.</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $0.1(x + 3)(x + 1.5)(x - 0.5)(x - 2.5)$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $0.1(x - 3)(x + 1.5)(x - 0.5)(x - 2.5)$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $1(x + 3)(x + 1.5)(x - 0.5)(x - 2.5)$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $0.1(x + 3)(x + 1.5)(x + 0.5)(x - 2.5)$</div>
+                </div>
+            </div>
+
+            <!-- Question 16 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 16:</span></h4>
+                <p class="mb-4">The image contains two curves that intersect at two points with $x$-coordinates $p$ and $q$, where $p < q$. What is the value of $(p + q)(q - p)$?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $8$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $0$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $16$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $-16$</div>
+                </div>
+            </div>
+
+            <!-- Question 17 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 17:</span></h4>
+                <p class="mb-4">The figure shows a square with side length $5\text{ cm}$. A circle is inscribed within the square, tangent to all four sides. Find the area of one of the four shaded regions that lie outside the circle but inside the square, in $\text{ cm}^2$. Round your answer to two decimal places.</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $5.37 \text{ sq cm}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $13.38 \text{ sq cm}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $1.34 \text{ sq cm}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $2.32 \text{ sq cm}$</div>
+                </div>
+            </div>
+
+            <!-- Question 18 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 18:</span></h4>
+                <p class="mb-4">A storage bin is composed of a cube with side length $6\text{ meters}$ and a half-cylinder on top, where the cylinder's diameter matches the side length of the cube. What is half of the total volume of the bin, in cubic meters?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $216 + 27\pi$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $216 + \frac{27}{2}\pi$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $108 + \frac{27}{2}\pi$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $108 + 54\pi$</div>
+                </div>
+            </div>
+
+            <!-- Question 19 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 19:</span></h4>
+                <p class="mb-4">The figure shows a diagram of a ski slope. For safety regulations, the angle $\theta$ the slope makes with the horizontal must be no less than $15^\circ$ and no more than $20^\circ$. The vertical drop is $20\text{ meters}$. Which of the following could be the length of the ski slope, $L$, in meters?</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $55 \text{ meters}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $21 \text{ meters}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $25 \text{ meters}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $65 \text{ meters}$</div>
+                </div>
+            </div>
+
+            <!-- Question 20 -->
+            <div class="p-4 border border-gray-200 rounded-lg shadow-md">
+                <h4 class="text-xl font-semibold mb-3"><span class="question-number">Question 20:</span></h4>
+                <p class="mb-4">The height (in meters) of a ball launched vertically is modeled by $h(t) = -4.9t^2 + 30t + 10$, where $t$ is the time in seconds. At what time does the ball reach a height of $25\text{ meters}$ for the second time? Round your answer to the nearest tenth of a second.</p>
+                <div class="space-y-2 text-gray-700">
+                    <div class="p-2 bg-gray-50 rounded-md">A. $0.5\text{ s}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">B. $2.8\text{ s}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">C. $5.6\text{ s}$</div>
+                    <div class="p-2 bg-gray-50 rounded-md">D. $3.1\text{ s}$</div>
+                </div>
+            </div>
+            
+        </div>
+        
+    </div>
+
+</body>
+</html>
+
